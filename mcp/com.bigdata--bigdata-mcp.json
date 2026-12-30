@@ -1,0 +1,12 @@
+{
+  "serverId": "com.bigdata/bigdata-mcp",
+  "date": "2026-12-30",
+  "config": {
+    "type": "streamable-http",
+    "url": "https://mcp.bigdata.com/",
+    "headers": {
+      "x-api-key": "${BIGDATA_API_KEY}"
+    },
+    "notes": "BIGDATA_API_KEY must hold a Bigdata.com API key, created at https://platform.bigdata.com/api-keys. Hosts that support OAuth with a pre-registered client can also connect to this server through their own Bigdata.com sign-in without an API key."
+  }
+}
