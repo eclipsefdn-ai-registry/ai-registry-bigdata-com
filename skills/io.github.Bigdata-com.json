@@ -1,0 +1,8 @@
+{
+  "skillId": "io.github.Bigdata-com",
+  "date": "2026-12-30",
+  "source": {
+    "url": "https://github.com/Bigdata-com/bigdata-plugins-marketplace.git",
+    "path": "plugins/bigdata-com/skills/*"
+  }
+}
